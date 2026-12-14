@@ -1,0 +1,154 @@
+@font-face {
+    font-family: عمر;
+    src: url(./Fonts/Omar_Arabic_Omar_Regular.otf);
+}
+
+@font-face {
+    font-family: English;
+    src: url(./Fonts/IMFellEnglish-Regular.ttf);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.One {
+    background-color: #f8d691 !important;
+    color: black !important;
+    flex-grow: 0.25;
+}
+
+body {
+    margin: 0;
+    background-color: #E7EFFD;
+    font-family: عمر;
+    position: relative;
+}
+
+.TopList {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    background-color: #041943;
+    overflow: hidden;
+    font-size: 32px;
+    margin-bottom: 20px;
+    margin-top: 55px;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    text-align: center;
+    z-index: 2;
+}
+
+.TopList a {
+    width: calc(95% / 2);
+    padding: 20px;
+    background-color: #6695F5;
+    color: #E7EFFD;
+    transition-duration: 0.5s;
+    transition: flex-grow, background-color 0.2s, 0.5s;
+    font-size: 40px;
+    border-color: white;
+    border-radius: 20px;
+    border-width: 5px;
+    border-style: solid;
+    text-decoration: none;
+}
+
+.TopList a:hover {
+    background-color: #f8d691;
+    flex-grow: 0.5;
+    cursor: pointer;
+    color: #181002;
+}
+
+.Intro {
+    text-align: center;
+    padding: 30px;
+}
+
+.MT {
+    height: 50px;
+}
+
+.IT {
+    display: block;
+    color: white;
+    text-align: center;
+    background-color: #3A78F2;
+    padding: 10px 30px;
+    border-radius: 20px;
+    box-sizing: content-box;
+    margin: 20px auto auto auto;
+    width: fit-content;
+    font-size: 60px;
+}
+
+.InI {
+    background-color: #91B3F8;
+    align-items: center;
+    padding: 10px;
+    margin: 0px 90px 0px 100px;
+    font-size: 25px;
+    border-right-color: #041943;
+    border-right-width: 10px;
+    border-right-style: solid;
+    border-radius: 10px;
+}
+
+.I {
+    background-color: #91B3F8;
+    text-align: center;
+    margin: 30px 50px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: black 7px solid;
+    padding: 60px 60px 30px 60px;
+}
+
+.Title {
+    display: inline-block;
+    box-sizing: border-box;
+    font-size: 40px;
+    background-color: #041943;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 20px;
+    margin-top: 20px;
+    color: #E7EFFD;
+    letter-spacing: 5px;
+    border-radius: 20px;
+    border: white 5px solid;
+    position: relative;
+    bottom: 29px;
+}
+
+.L {
+    background-color: #3977F3;
+    list-style: none;
+    padding: 10px 0;
+    margin: 10px 20px;
+    width: 97%;
+    border-radius: 10px
+}
+
+.LI {
+    margin: 10px;
+    background-color: #6595F6;
+    text-align: right;
+    font-size: 20px;
+    box-sizing: border-box;
+    padding: 5px;
+    text-decoration: none;
+}
+
+span {
+    font-family: English;
+    background-color: #596EA6;
+}
+
+.SP {
+    font-family: عمر;
+
+}
